@@ -5,6 +5,10 @@ A passive threat intelligence portfolio showing how to turn public intrusion rep
 - [Read the investigation report (PDF)](Passive_Threat_Intelligence_Portfolio.pdf)
 - [Browse the 18-entry IOC and artefact register (CSV)](IOC_Register.csv)
 
+## Updates
+
+- [3 December 2026: three newly reported investigations](updates/2026-12-03/README.md) · [16-entry IOC register](updates/2026-12-03/IOC_Register.csv). Covers Protopterus, a fake game-cheat infostealer and React2Keys.
+
 ## Case studies
 
 | Case | Public evidence | Investigative focus |
